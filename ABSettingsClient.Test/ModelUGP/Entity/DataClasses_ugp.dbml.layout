@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 17.375" name="DataClasses_ugp">
+  <DataContextMoniker Name="/DataClasses_ugpDataContext" />
+  <nestedChildShapes>
+    <classShape Id="59f5054b-178c-47bc-a97e-fd85f5951472" absoluteBounds="1.75, 12.875, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_application" />
+      <nestedChildShapes>
+        <elementListCompartment Id="826b4537-3d58-4996-a24b-69910d259ba1" absoluteBounds="1.7650000000000001, 13.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f62d4e11-63eb-49b1-911b-d822d048c6d9" absoluteBounds="3.5, 15.5, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_usersextraattribute" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7a63d425-ee05-4640-84cb-6b8ba16773f6" absoluteBounds="3.515, 15.96, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dc8fa13d-ade1-4620-9a80-41a6abb57b9b" absoluteBounds="0.75, 3.875, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_group" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4ade6962-7c5c-4771-83bc-614581fb370a" absoluteBounds="0.765, 4.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5f6ec8ca-fb0e-40d1-89c8-25a45d8c526c" absoluteBounds="3.5, 3.75, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_groups2group" />
+      <nestedChildShapes>
+        <elementListCompartment Id="07ff0fd9-b6fb-4a1d-a70d-6eb5165b8535" absoluteBounds="3.515, 4.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0df40b30-7b02-4d0a-9229-1110c0be3b1a" absoluteBounds="1.5, 9.75, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_module" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8a054273-b8fb-467d-8e1d-825f924f13af" absoluteBounds="1.5150000000000001, 10.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="72caa9ab-7c87-48b6-a554-4c2a1a292837" absoluteBounds="0.75, 6.625, 2, 1.5785953776041657">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_permission" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b409279b-de99-48fb-8ab7-e5aca6fcee21" absoluteBounds="0.765, 7.085, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bca25f04-e0cf-4cdd-b2df-7ad01d1b8ade" absoluteBounds="3.5, 6.375, 2, 2.1554996744791657">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_permissionsmember" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3b2e20af-70e4-48f2-a5e6-aba9eecd6a9e" absoluteBounds="3.515, 6.835, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fafb0c81-fc30-4a8c-8a30-d9c1f320312c" absoluteBounds="0.75, 1.625, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_user" />
+      <nestedChildShapes>
+        <elementListCompartment Id="06b9043b-ab0e-438b-8a51-62781006aae0" absoluteBounds="0.765, 2.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ad6e7de6-d0f3-438b-8f3e-434cbd112ccd" absoluteBounds="3.5, 0.75, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/DataClasses_ugpDataContext/ugp_users2group" />
+      <nestedChildShapes>
+        <elementListCompartment Id="eeee91af-9bbb-4cf0-b10b-be95c1dbe033" absoluteBounds="3.515, 1.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 4.47199625651042); (3.10416666666667 : 4.47199625651042 : JumpStart); (3.33333333333333 : 4.47199625651042 : JumpEnd); (3.5 : 4.47199625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_group/ugp_group_ugp_groups2group" />
+      <nodes>
+        <classShapeMoniker Id="dc8fa13d-ade1-4620-9a80-41a6abb57b9b" />
+        <classShapeMoniker Id="5f6ec8ca-fb0e-40d1-89c8-25a45d8c526c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 4.11099812825521); (3.10416666666667 : 4.11099812825521 : JumpStart); (3.33333333333333 : 4.11099812825521 : JumpEnd); (3.5 : 4.11099812825521)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_group/ugp_group_ugp_groups2group1" />
+      <nodes>
+        <classShapeMoniker Id="dc8fa13d-ade1-4620-9a80-41a6abb57b9b" />
+        <classShapeMoniker Id="5f6ec8ca-fb0e-40d1-89c8-25a45d8c526c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.625 : 12.875); (2.625 : 11.1362939453125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_application/ugp_application_ugp_module" />
+      <nodes>
+        <classShapeMoniker Id="59f5054b-178c-47bc-a97e-fd85f5951472" />
+        <classShapeMoniker Id="0df40b30-7b02-4d0a-9229-1110c0be3b1a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.125 : 9.75); (2.125 : 8.20359537760417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_module/ugp_module_ugp_permission" />
+      <nodes>
+        <classShapeMoniker Id="0df40b30-7b02-4d0a-9229-1110c0be3b1a" />
+        <classShapeMoniker Id="72caa9ab-7c87-48b6-a554-4c2a1a292837" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 5.06899251302083); (3.125 : 5.44399251302083); (3.125 : 7.45274983723958); (3.16666666666667 : 7.45274983723958 : JumpStart); (3.33333333333333 : 7.45274983723958 : JumpEnd); (3.5 : 7.45274983723958)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_group/ugp_group_ugp_permissionsmember" />
+      <nodes>
+        <classShapeMoniker Id="dc8fa13d-ade1-4620-9a80-41a6abb57b9b" />
+        <classShapeMoniker Id="bca25f04-e0cf-4cdd-b2df-7ad01d1b8ade" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 6.97637491861979); (3.04166666666667 : 6.97637491861979 : JumpStart); (3.33333333333333 : 6.97637491861979 : JumpEnd); (3.5 : 6.97637491861979)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_permission/ugp_permission_ugp_permissionsmember" />
+      <nodes>
+        <classShapeMoniker Id="72caa9ab-7c87-48b6-a554-4c2a1a292837" />
+        <classShapeMoniker Id="bca25f04-e0cf-4cdd-b2df-7ad01d1b8ade" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 2.31814697265625); (3.25 : 2.31814697265625); (3.25 : 9.5); (4.6562495 : 9.5); (4.6562495 : 15.5)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_user/ugp_user_ugp_usersextraattribute" />
+      <nodes>
+        <classShapeMoniker Id="fafb0c81-fc30-4a8c-8a30-d9c1f320312c" />
+        <classShapeMoniker Id="f62d4e11-63eb-49b1-911b-d822d048c6d9" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 2.9494429077524); (3.1875 : 3.3869429077524); (3.1875 : 8.02287675585938); (3.5 : 8.02287675585938)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_user/ugp_user_ugp_permissionsmember" />
+      <nodes>
+        <classShapeMoniker Id="fafb0c81-fc30-4a8c-8a30-d9c1f320312c" />
+        <classShapeMoniker Id="bca25f04-e0cf-4cdd-b2df-7ad01d1b8ade" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 3.875); (3.19107443490112 : 3.43392556509888 : JumpStart); (3.30892556509888 : 3.31607443490112 : JumpEnd); (3.375 : 3.25); (3.375 : 1.44314697265625); (3.5 : 1.44314697265625)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_group/ugp_group_ugp_users2group" />
+      <nodes>
+        <classShapeMoniker Id="dc8fa13d-ade1-4620-9a80-41a6abb57b9b" />
+        <classShapeMoniker Id="ad6e7de6-d0f3-438b-8f3e-434cbd112ccd" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 1.88064697265625); (3.29166666666667 : 1.88064697265625 : JumpStart); (3.45833333333333 : 1.88064697265625 : JumpEnd); (3.5 : 1.88064697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses_ugpDataContext/ugp_user/ugp_user_ugp_users2group" />
+      <nodes>
+        <classShapeMoniker Id="fafb0c81-fc30-4a8c-8a30-d9c1f320312c" />
+        <classShapeMoniker Id="ad6e7de6-d0f3-438b-8f3e-434cbd112ccd" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="abs_ugp" Class="DataClasses_ugpDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=absql01d;Initial Catalog=abs_ugp;Persist Security Info=True;User ID=sa" SettingsObjectName="AB.Settings.Test.Properties.Settings" SettingsPropertyName="abs_ugpConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.ugp_applications" Member="ugp_applications">
+    <Type Name="ugp_application">
+      <Column Name="applications_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="applications_name" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Association Name="ugp_application_ugp_module" Member="ugp_modules" ThisKey="applications_id" OtherKey="applications_id" Type="ugp_module" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_usersextraattributes" Member="ugp_usersextraattributes">
+    <Type Name="ugp_usersextraattribute">
+      <Column Name="usersextraattributes_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="users_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="usersextraattributes_key" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Column Name="usersextraattributes_value" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Association Name="ugp_user_ugp_usersextraattribute" Member="ugp_user" ThisKey="users_id" OtherKey="users_id" Type="ugp_user" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_groups" Member="ugp_groups">
+    <Type Name="ugp_group">
+      <Column Name="groups_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="groups_name" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Association Name="ugp_group_ugp_groups2group" Member="ugp_groups2groups" ThisKey="groups_id" OtherKey="groups_id" Type="ugp_groups2group" />
+      <Association Name="ugp_group_ugp_groups2group1" Member="ugp_groups2groups1" ThisKey="groups_id" OtherKey="groups_id_members" Type="ugp_groups2group" />
+      <Association Name="ugp_group_ugp_permissionsmember" Member="ugp_permissionsmembers" ThisKey="groups_id" OtherKey="groups_id" Type="ugp_permissionsmember" />
+      <Association Name="ugp_group_ugp_users2group" Member="ugp_users2groups" ThisKey="groups_id" OtherKey="groups_id" Type="ugp_users2group" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_groups2groups" Member="ugp_groups2groups">
+    <Type Name="ugp_groups2group">
+      <Column Name="groups_id" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="groups_id_members" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="groups2groups_logusername" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Association Name="ugp_group_ugp_groups2group" Member="ugp_group" ThisKey="groups_id" OtherKey="groups_id" Type="ugp_group" IsForeignKey="true" />
+      <Association Name="ugp_group_ugp_groups2group1" Member="ugp_group1" ThisKey="groups_id_members" OtherKey="groups_id" Type="ugp_group" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_modules" Member="ugp_modules">
+    <Type Name="ugp_module">
+      <Column Name="modules_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="applications_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="modules_name" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Association Name="ugp_module_ugp_permission" Member="ugp_permissions" ThisKey="modules_id" OtherKey="modules_id" Type="ugp_permission" />
+      <Association Name="ugp_application_ugp_module" Member="ugp_application" ThisKey="applications_id" OtherKey="applications_id" Type="ugp_application" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_permissions" Member="ugp_permissions">
+    <Type Name="ugp_permission">
+      <Column Name="permissions_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="modules_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="permissions_name" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Column Name="permissions_description" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Association Name="ugp_permission_ugp_permissionsmember" Member="ugp_permissionsmembers" ThisKey="permissions_id" OtherKey="permissions_id" Type="ugp_permissionsmember" />
+      <Association Name="ugp_module_ugp_permission" Member="ugp_module" ThisKey="modules_id" OtherKey="modules_id" Type="ugp_module" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_permissionsmembers" Member="ugp_permissionsmembers">
+    <Type Name="ugp_permissionsmember">
+      <Column Name="permissionsmembers_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="permissions_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="users_id" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="groups_id" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="permissionsmembers_allowdeny" Type="System.Byte" DbType="TinyInt NOT NULL" CanBeNull="false" />
+      <Column Name="permissionsmembers_notes" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="permissionsmembers_logusername" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Association Name="ugp_group_ugp_permissionsmember" Member="ugp_group" ThisKey="groups_id" OtherKey="groups_id" Type="ugp_group" IsForeignKey="true" />
+      <Association Name="ugp_permission_ugp_permissionsmember" Member="ugp_permission" ThisKey="permissions_id" OtherKey="permissions_id" Type="ugp_permission" IsForeignKey="true" />
+      <Association Name="ugp_user_ugp_permissionsmember" Member="ugp_user" ThisKey="users_id" OtherKey="users_id" Type="ugp_user" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_users" Member="ugp_users">
+    <Type Name="ugp_user">
+      <Column Name="users_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="users_username" Type="System.String" DbType="VarChar(64) NOT NULL" CanBeNull="false" />
+      <Column Name="users_displayname" Type="System.String" DbType="VarChar(256) NOT NULL" CanBeNull="false" />
+      <Association Name="ugp_user_ugp_usersextraattribute" Member="ugp_usersextraattributes" ThisKey="users_id" OtherKey="users_id" Type="ugp_usersextraattribute" />
+      <Association Name="ugp_user_ugp_permissionsmember" Member="ugp_permissionsmembers" ThisKey="users_id" OtherKey="users_id" Type="ugp_permissionsmember" />
+      <Association Name="ugp_user_ugp_users2group" Member="ugp_users2groups" ThisKey="users_id" OtherKey="users_id" Type="ugp_users2group" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ugp_users2groups" Member="ugp_users2groups">
+    <Type Name="ugp_users2group">
+      <Column Name="users_id" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="groups_id" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="users2groups_logusername" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Association Name="ugp_group_ugp_users2group" Member="ugp_group" ThisKey="groups_id" OtherKey="groups_id" Type="ugp_group" IsForeignKey="true" />
+      <Association Name="ugp_user_ugp_users2group" Member="ugp_user" ThisKey="users_id" OtherKey="users_id" Type="ugp_user" IsForeignKey="true" />
+    </Type>
+  </Table>
+</Database>

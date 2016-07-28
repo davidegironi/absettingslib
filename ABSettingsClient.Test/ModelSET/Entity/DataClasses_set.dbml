@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="abs_set" Class="DataClasses_setDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=absql01d;Initial Catalog=abs_set;Persist Security Info=True;User ID=sa" SettingsObjectName="AB.Settings.Test.Properties.Settings" SettingsPropertyName="abs_setConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.set_applications" Member="set_applications">
+    <Type Name="set_application">
+      <Column Name="applications_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="applications_name" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Association Name="set_application_set_module" Member="set_modules" ThisKey="applications_id" OtherKey="applications_id" Type="set_module" />
+    </Type>
+  </Table>
+  <Table Name="dbo.set_settingsvalues" Member="set_settingsvalues">
+    <Type Name="set_settingsvalue">
+      <Column Name="settingsvalues_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="settings_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="users_id" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="settingsvalues_value" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="settingsvalues_notes" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="settingsvalues_logusername" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Association Name="set_setting_set_settingsvalue" Member="set_setting" ThisKey="settings_id" OtherKey="settings_id" Type="set_setting" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.set_modules" Member="set_modules">
+    <Type Name="set_module">
+      <Column Name="modules_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="applications_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="modules_name" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Association Name="set_module_set_setting" Member="set_settings" ThisKey="modules_id" OtherKey="modules_id" Type="set_setting" />
+      <Association Name="set_application_set_module" Member="set_application" ThisKey="applications_id" OtherKey="applications_id" Type="set_application" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.set_settings" Member="set_settings">
+    <Type Name="set_setting">
+      <Column Name="settings_id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="modules_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="settings_name" Type="System.String" DbType="VarChar(128) NOT NULL" CanBeNull="false" />
+      <Column Name="settings_description" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Association Name="set_setting_set_settingsvalue" Member="set_settingsvalues" ThisKey="settings_id" OtherKey="settings_id" Type="set_settingsvalue" />
+      <Association Name="set_module_set_setting" Member="set_module" ThisKey="modules_id" OtherKey="modules_id" Type="set_module" IsForeignKey="true" />
+    </Type>
+  </Table>
+</Database>
