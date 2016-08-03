@@ -6,10 +6,10 @@
 #endregion
 
 using System;
-using System.Linq;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
+using System.Linq;
 
 namespace AB.Settings
 {
@@ -266,7 +266,7 @@ SELECT @@IDENTITY AS 'Identity';";
                     sql_rd1.Close();
                 }
                 else
-                { 
+                {
                     //update the setting value
                     sql_cm1 = new SqlCommand();
                     sql_cm1.Connection = sqlConnection;
