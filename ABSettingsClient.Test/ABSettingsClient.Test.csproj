@@ -41,6 +41,12 @@
     <Reference Include="ABLinqDataModel">
       <HintPath>..\packages\Ext\ABLinqDataModel\ABLinqDataModel.dll</HintPath>
     </Reference>
+    <Reference Include="ABModelMiniSettings">
+      <HintPath>..\packages\Ext\ABModelMiniSettings\ABModelMiniSettings.dll</HintPath>
+    </Reference>
+    <Reference Include="ABModelMiniUGP">
+      <HintPath>..\packages\Ext\ABModelMiniUGP\ABModelMiniUGP.dll</HintPath>
+    </Reference>
     <Reference Include="nunit.framework, Version=2.6.4.14350, Culture=neutral, PublicKeyToken=96d09a1eb7f44a77, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\packages\NUnit.2.6.4\lib\nunit.framework.dll</HintPath>
@@ -63,50 +69,15 @@
   </Choose>
   <ItemGroup>
     <Compile Include="ABSettingsClientTest.cs" />
-    <Compile Include="ModelSET\ABSETModel.cs" />
-    <Compile Include="ModelUGP\ABUGPModel.cs" />
-    <Compile Include="ModelSET\Entity\DataClasses_set.designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>DataClasses_set.dbml</DependentUpon>
-    </Compile>
-    <Compile Include="ModelUGP\Entity\DataClasses_ugp.designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>DataClasses_ugp.dbml</DependentUpon>
-    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\Settings.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
       <DependentUpon>Settings.settings</DependentUpon>
     </Compile>
-    <Compile Include="ModelSET\Repositories\SettingsValuesRepository.cs" />
-    <Compile Include="ModelSET\Repositories\SettingsRepository.cs" />
-    <Compile Include="ModelSET\Repositories\ModulesRepository.cs" />
-    <Compile Include="ModelSET\Repositories\ApplicationsRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\ApplicationsRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\Groups2GroupsRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\GroupsRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\ModulesRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\PermissionsMembersRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\PermissionsRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\Users2GroupsRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\UsersExtraAttributesRepository.cs" />
-    <Compile Include="ModelUGP\Repositories\UsersRepository.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
-    <None Include="ModelSET\Entity\DataClasses_set.dbml">
-      <Generator>MSLinqToSQLGenerator</Generator>
-      <LastGenOutput>DataClasses_set.designer.cs</LastGenOutput>
-      <SubType>Designer</SubType>
-    </None>
-    <None Include="ModelUGP\Entity\DataClasses_ugp.dbml">
-      <Generator>MSLinqToSQLGenerator</Generator>
-      <LastGenOutput>DataClasses_ugp.designer.cs</LastGenOutput>
-      <SubType>Designer</SubType>
-    </None>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -120,17 +91,7 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <None Include="ModelSET\Entity\DataClasses_set.dbml.layout">
-      <DependentUpon>DataClasses_set.dbml</DependentUpon>
-    </None>
-  </ItemGroup>
-  <ItemGroup>
     <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="ModelUGP\Entity\DataClasses_ugp.dbml.layout">
-      <DependentUpon>DataClasses_ugp.dbml</DependentUpon>
-    </None>
   </ItemGroup>
   <ItemGroup />
   <Choose>

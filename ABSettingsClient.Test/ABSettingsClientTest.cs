@@ -1,7 +1,7 @@
-﻿using AB.Settings.Test.ModelSET;
-using AB.Settings.Test.ModelSET.Entity;
-using AB.Settings.Test.ModelUGP;
-using AB.Settings.Test.ModelUGP.Entity;
+﻿using AB.ModelMini.Settings;
+using AB.ModelMini.Settings.Entity;
+using AB.ModelMini.UGP;
+using AB.ModelMini.UGP.Entity;
 using NUnit.Framework;
 using System;
 using System.Collections.Generic;
@@ -13,14 +13,14 @@ namespace AB.Settings.Test
     [TestFixture]
     public partial class ABSettingsClientTest
     {
-        ABUGPModel ugpmodel;
-        ABSETModel setmodel;
+        ABModelMiniUGP ugpmodel;
+        ABModelMiniSettings setmodel;
         ABSettingsClient settingsclient;
 
         public ABSettingsClientTest()
         {
-            ugpmodel = new ABUGPModel(ConfigurationManager.AppSettings["ugpConnectionString"]);
-            setmodel = new ABSETModel(ConfigurationManager.AppSettings["setConnectionString"]);
+            ugpmodel = new ABModelMiniUGP(ConfigurationManager.AppSettings["ugpConnectionString"]);
+            setmodel = new ABModelMiniSettings(ConfigurationManager.AppSettings["setConnectionString"]);
             settingsclient = new ABSettingsClient(ConfigurationManager.AppSettings["settingsConnectionString"]);
 
             //add users
