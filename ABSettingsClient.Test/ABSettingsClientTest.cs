@@ -52,7 +52,7 @@ namespace AB.Settings.Test
             {
                 applications_name = "Test_App4"
             });
-            applications_id = applications_id = _modelminiSettings.Applications.FirstOrDefault(r => r.applications_name == "Test_App4").applications_id;
+            applications_id = _modelminiSettings.Applications.FirstOrDefault(r => r.applications_name == "Test_App4").applications_id;
             _modelminiSettings.Modules.Add(new set_module()
             {
                 applications_id = applications_id,
