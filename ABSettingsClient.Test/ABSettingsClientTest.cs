@@ -1,12 +1,17 @@
-﻿using AB.ModelMini.Settings;
-using AB.ModelMini.Settings.Entity;
-using AB.ModelMini.UGP;
-using AB.ModelMini.UGP.Entity;
-using NUnit.Framework;
+﻿using NUnit.Framework;
 using System;
 using System.Collections.Generic;
 using System.Configuration;
 using System.Linq;
+using AB.ModelMini.UGP;
+using AB.ModelMini.Settings;
+#if NETFRAMEWORK
+using AB.ModelMini.UGP.Model.Entity;
+using AB.ModelMini.Settings.Model.Entity;
+#else
+using AB.ModelMini.UGP.Model.Entity.Models;
+using AB.ModelMini.Settings.Model.Entity.Models;
+#endif
 
 namespace AB.Settings.Test
 {
@@ -19,19 +24,19 @@ namespace AB.Settings.Test
 
         public ABSettingsClientTest()
         {
-            _modelminiUGP = new ABModelMiniUGP(ConfigurationManager.AppSettings["modelminiugpConnectionString"]);
-            _modelminiSettings = new ABModelMiniSettings(ConfigurationManager.AppSettings["modelminisettingsConnectionString"]);
+            _modelminiUGP = new ABModelMiniUGP();
+            _modelminiSettings = new ABModelMiniSettings();
             settingsclient = new ABSettingsClient(ConfigurationManager.AppSettings["settingsConnectionString"]);
 
             //add users
             try
             {
-                _modelminiUGP.Users.Add(new ugp_user() { users_username = "Test_User4", users_displayname = "Test User4" });
+                _modelminiUGP.Users.Add(new ugp_users() { users_username = "Test_User4", users_displayname = "Test User4" });
             }
             catch { }
             try
             {
-                _modelminiUGP.Users.Add(new ugp_user() { users_username = "Test_User5", users_displayname = "Test User5" });
+                _modelminiUGP.Users.Add(new ugp_users() { users_username = "Test_User5", users_displayname = "Test User5" });
             }
             catch { }
 
@@ -48,45 +53,45 @@ namespace AB.Settings.Test
             //add settings
             int applications_id = -1;
             int modules_id = -1;
-            _modelminiSettings.Applications.Add(new set_application()
+            _modelminiSettings.Applications.Add(new set_applications()
             {
                 applications_name = "Test_App4"
             });
             applications_id = _modelminiSettings.Applications.FirstOrDefault(r => r.applications_name == "Test_App4").applications_id;
-            _modelminiSettings.Modules.Add(new set_module()
+            _modelminiSettings.Modules.Add(new set_modules()
             {
                 applications_id = applications_id,
                 modules_name = "Test_A4Module1"
             });
             modules_id = _modelminiSettings.Modules.FirstOrDefault(r => r.applications_id == applications_id && r.modules_name == "Test_A4Module1").modules_id;
-            _modelminiSettings.Settings.Add(new set_setting()
+            _modelminiSettings.Settings.Add(new set_settings()
             {
                 modules_id = modules_id,
                 settings_name = "Test_A4M1Set1"
             });
-            _modelminiSettings.Settings.Add(new set_setting()
+            _modelminiSettings.Settings.Add(new set_settings()
             {
                 modules_id = modules_id,
                 settings_name = "Test_A4M1Set2"
             });
-            _modelminiSettings.Settings.Add(new set_setting
+            _modelminiSettings.Settings.Add(new set_settings
                 ()
             {
                 modules_id = modules_id,
                 settings_name = "Test_A4M1Set3"
             });
-            _modelminiSettings.Modules.Add(new set_module()
+            _modelminiSettings.Modules.Add(new set_modules()
             {
                 applications_id = applications_id,
                 modules_name = "Test_A4Module2"
             });
             modules_id = _modelminiSettings.Modules.FirstOrDefault(r => r.applications_id == applications_id && r.modules_name == "Test_A4Module2").modules_id;
-            _modelminiSettings.Settings.Add(new set_setting()
+            _modelminiSettings.Settings.Add(new set_settings()
             {
                 modules_id = modules_id,
                 settings_name = "Test_A4M2Set1"
             });
-            _modelminiSettings.Settings.Add(new set_setting()
+            _modelminiSettings.Settings.Add(new set_settings()
             {
                 modules_id = modules_id,
                 settings_name = "Test_A4M2Set2"
@@ -165,16 +170,16 @@ namespace AB.Settings.Test
 
             _modelminiSettings.SettingsValues.Remove(_modelminiSettings.SettingsValues.List(r => r.settings_id == settings_id).ToArray());
 
-            set_settingsvalue settingsvalues1 = new set_settingsvalue()
+            set_settingsvalues settingsvalues1 = new set_settingsvalues()
             {
                 settings_id = settings_id,
                 users_id = null,
                 settingsvalues_value = "a"
             };
 
-            Assert.IsFalse(settingsclient.HasSettingValue(users_id1, settings_id));
+            Assert.That(settingsclient.HasSettingValue(users_id1, settings_id), Is.EqualTo(false));
             _modelminiSettings.SettingsValues.Add(settingsvalues1);
-            Assert.IsTrue(settingsclient.HasSettingValue(users_id1, settings_id));
+            Assert.That(settingsclient.HasSettingValue(users_id1, settings_id), Is.EqualTo(true));
 
             _modelminiSettings.SettingsValues.Remove(settingsvalues1);
         }
@@ -187,13 +192,13 @@ namespace AB.Settings.Test
 
             _modelminiSettings.SettingsValues.Remove(_modelminiSettings.SettingsValues.List(r => r.settings_id == settings_id).ToArray());
 
-            set_settingsvalue settingsvalues1 = new set_settingsvalue()
+            set_settingsvalues settingsvalues1 = new set_settingsvalues()
             {
                 settings_id = settings_id,
                 users_id = null,
                 settingsvalues_value = "a"
             };
-            set_settingsvalue settingsvalues2 = new set_settingsvalue()
+            set_settingsvalues settingsvalues2 = new set_settingsvalues()
             {
                 settings_id = settings_id,
                 users_id = users_id1,
@@ -234,13 +239,13 @@ namespace AB.Settings.Test
 
             _modelminiSettings.SettingsValues.Remove(_modelminiSettings.SettingsValues.List(r => r.settings_id == settings_id1).ToArray());
 
-            set_settingsvalue settingsvalues1 = new set_settingsvalue()
+            set_settingsvalues settingsvalues1 = new set_settingsvalues()
             {
                 settings_id = settings_id1,
                 users_id = users_id1,
                 settingsvalues_value = "u1"
             };
-            set_settingsvalue settingsvalues2 = new set_settingsvalue()
+            set_settingsvalues settingsvalues2 = new set_settingsvalues()
             {
                 settings_id = settings_id1,
                 users_id = null,
@@ -248,9 +253,9 @@ namespace AB.Settings.Test
             };
 
             _modelminiSettings.SettingsValues.Add(settingsvalues2);
-            Assert.IsFalse(settingsclient.RemoveSettingValue(users_id1, settings_id1));
+            Assert.That(settingsclient.RemoveSettingValue(users_id1, settings_id1), Is.EqualTo(false));
             _modelminiSettings.SettingsValues.Add(settingsvalues1);
-            Assert.IsTrue(settingsclient.RemoveSettingValue(users_id1, settings_id1));
+            Assert.That(settingsclient.RemoveSettingValue(users_id1, settings_id1), Is.EqualTo(true));
 
             _modelminiSettings.SettingsValues.Remove(settingsvalues2);
         }
@@ -267,19 +272,19 @@ namespace AB.Settings.Test
             _modelminiSettings.SettingsValues.Remove(_modelminiSettings.SettingsValues.List(r => r.settings_id == settings_id1).ToArray());
             _modelminiSettings.SettingsValues.Remove(_modelminiSettings.SettingsValues.List(r => r.settings_id == settings_id2).ToArray());
 
-            set_settingsvalue settingsvalues1 = new set_settingsvalue()
+            set_settingsvalues settingsvalues1 = new set_settingsvalues()
             {
                 settings_id = settings_id1,
                 users_id = users_id1,
                 settingsvalues_value = "u1"
             };
-            set_settingsvalue settingsvalues2 = new set_settingsvalue()
+            set_settingsvalues settingsvalues2 = new set_settingsvalues()
             {
                 settings_id = settings_id1,
                 users_id = null,
                 settingsvalues_value = "a1"
             };
-            set_settingsvalue settingsvalues3 = new set_settingsvalue()
+            set_settingsvalues settingsvalues3 = new set_settingsvalues()
             {
                 settings_id = settings_id1,
                 users_id = users_id2,

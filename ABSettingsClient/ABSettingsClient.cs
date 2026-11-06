@@ -322,7 +322,6 @@ WHERE
             try
             {
                 SqlCommand sql_cm1 = null;
-                SqlDataReader sql_rd1 = null;
 
                 //check if settings already exists for this user
                 sql_cm1 = new SqlCommand();
@@ -338,9 +337,7 @@ users_id = @users_id";
                 {
                     ret = true;
                 }
-                sql_rd1.Close();
 
-                sql_rd1.Dispose();
                 sql_cm1.Dispose();
             }
             catch
