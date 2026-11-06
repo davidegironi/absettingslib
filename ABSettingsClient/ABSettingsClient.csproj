@@ -3,10 +3,10 @@
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.Settings</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.30307.0</Version>
-    <AssemblyVersion>1.2.30307.0</AssemblyVersion>
-    <FileVersion>1.2.30307.0</FileVersion>
-    <PackageVersion>1.2.30307.0</PackageVersion>
+    <Version>1.2.32306.1</Version>
+    <AssemblyVersion>1.2.32306.1</AssemblyVersion>
+    <FileVersion>1.2.32306.1</FileVersion>
+    <PackageVersion>1.2.32306.1</PackageVersion>
     <AssemblyTitle>ABSettingsClient</AssemblyTitle>
     <Title>Settings Client library</Title>
     <Product>Settings Client library</Product>
@@ -40,10 +40,6 @@
       <PackagePath>
       </PackagePath>
     </None>
-  </ItemGroup>
-  <ItemGroup>
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="Microsoft.CSharp" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' != 'net472'">
     <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
