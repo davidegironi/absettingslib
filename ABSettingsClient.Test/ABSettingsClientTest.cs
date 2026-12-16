@@ -5,6 +5,8 @@ using System.Configuration;
 using System.Linq;
 using AB.ModelMini.UGP;
 using AB.ModelMini.Settings;
+using System.IO;
+
 #if NETFRAMEWORK
 using AB.ModelMini.UGP.Model.Entity;
 using AB.ModelMini.Settings.Model.Entity;
@@ -24,6 +26,11 @@ namespace AB.Settings.Test
 
         public ABSettingsClientTest()
         {
+#if !NETFRAMEWORK
+            AppDomain.CurrentDomain.SetData("APP_CONFIG_FILE", Path.Combine(TestContext.CurrentContext.TestDirectory, "ABSettingsClient.Test.dll.config"));
+#endif
+            Directory.SetCurrentDirectory(TestContext.CurrentContext.TestDirectory);
+
             _modelminiUGP = new ABModelMiniUGP();
             _modelminiSettings = new ABModelMiniSettings();
             settingsclient = new ABSettingsClient(ConfigurationManager.AppSettings["settingsConnectionString"]);
