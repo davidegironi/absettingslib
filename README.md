@@ -1,7 +1,7 @@
 About
 ===
 
-**ABSettings** is a library to implement settings helper over SQL.
+**ABSettingsLib** provides a .NET client library for managing application settings and user-specific values in SQL Server.
 
 ## Development
 
