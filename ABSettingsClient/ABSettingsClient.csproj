@@ -3,10 +3,10 @@
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.Settings</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.32417.1</Version>
-    <AssemblyVersion>1.2.32417.1</AssemblyVersion>
-    <FileVersion>1.2.32417.1</FileVersion>
-    <PackageVersion>1.2.32417.1</PackageVersion>
+    <Version>1.2.32418.1</Version>
+    <AssemblyVersion>1.2.32418.1</AssemblyVersion>
+    <FileVersion>1.2.32418.1</FileVersion>
+    <PackageVersion>1.2.32418.1</PackageVersion>
     <AssemblyTitle>ABSettingsClient</AssemblyTitle>
     <Title>Settings Client library</Title>
     <Product>Settings Client library</Product>
@@ -14,10 +14,10 @@
     <Authors>Davide Gironi</Authors>
     <Company>AvioBrain</Company>
     <Copyright>Copyright (c) Davide Gironi, 2015</Copyright>
-    <RepositoryUrl>https://github.com/davidegironi/absettings</RepositoryUrl>
+    <RepositoryUrl>https://github.com/davidegironi/absettingslib</RepositoryUrl>
     <PackageId>AvioBrain.SettingsClient</PackageId>
     <PackageTags>setting, library, helper</PackageTags>
-    <PackageProjectUrl>https://github.com/davidegironi/absettings</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/davidegironi/absettingslib</PackageProjectUrl>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageIcon>ico_setlib.png</PackageIcon>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
