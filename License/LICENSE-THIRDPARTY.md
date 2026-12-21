@@ -9,9 +9,9 @@ Projects scanned: 2. Package/version entries: 177.
 
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
-| AvioBrain.LinqDataModel | 1.2.32418.1 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.ModelMiniSettings | 1.1.32418.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.ModelMiniUGP | 1.1.32418.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LinqDataModel | 1.2.32420.1 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.ModelMiniSettings | 1.1.32420.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.ModelMiniUGP | 1.1.32420.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | Azure.Core | 1.25.0 | Transitive | net8.0 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | Azure.Identity | 1.7.0 | Transitive | net8.0 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | EntityFramework | 6.5.2 | Transitive | net472 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
@@ -94,9 +94,9 @@ Projects scanned: 2. Package/version entries: 177.
 | NUnit3TestAdapter | 6.3.1 | Direct | net472, net8.0 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | runtime.native.System.Data.SqlClient.sni | 4.7.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | runtime.native.System | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
-| runtime.win-arm64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | Not found in local NuGet metadata | Manual review required |
-| runtime.win-x64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | Not found in local NuGet metadata | Manual review required |
-| runtime.win-x86.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | Not found in local NuGet metadata | Manual review required |
+| runtime.win-arm64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
+| runtime.win-x64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
+| runtime.win-x86.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Buffers | 4.6.1 | Transitive | net472 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Collections.Concurrent | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Collections.Immutable | 10.0.0 | Transitive | net472 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
@@ -140,7 +140,7 @@ Projects scanned: 2. Package/version entries: 177.
 | System.Reflection.Emit.Lightweight | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Reflection.Emit | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Reflection.Extensions | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
-| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | Not found in local NuGet metadata | Manual review required |
+| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Reflection.Metadata | 8.0.0 | Transitive | net472 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Reflection.Primitives | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Reflection.TypeExtensions | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
@@ -159,7 +159,7 @@ Projects scanned: 2. Package/version entries: 177.
 | System.Runtime | 4.3.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Security.AccessControl | 4.7.0 | Transitive | net8.0, netcoreapp3.1 | ABSettingsClient.csproj, ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Security.AccessControl | 6.0.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
-| System.Security.Cryptography.Cng | 4.5.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | Not found in local NuGet metadata | Manual review required |
+| System.Security.Cryptography.Cng | 4.5.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Security.Cryptography.Cng | 5.0.0 | Transitive | net8.0 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Security.Cryptography.Primitives | 4.3.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Security.Cryptography.ProtectedData | 6.0.0 | Transitive | netcoreapp3.1 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
