@@ -9,9 +9,9 @@ Projects scanned: 2. Package/version entries: 177.
 
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
-| AvioBrain.LinqDataModel | 1.2.32420.1 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.ModelMiniSettings | 1.1.32420.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.ModelMiniUGP | 1.1.32420.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LinqDataModel | 1.2.32421.1 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.ModelMiniSettings | 1.1.32421.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.ModelMiniUGP | 1.1.32421.2 | Direct | net472, net8.0, netcoreapp3.1 | ABSettingsClient.Test.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | Azure.Core | 1.25.0 | Transitive | net8.0 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | Azure.Identity | 1.7.0 | Transitive | net8.0 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
 | EntityFramework | 6.5.2 | Transitive | net472 | ABSettingsClient.Test.csproj | MIT | NuGet expression; verify package terms |
